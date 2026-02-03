@@ -26,11 +26,18 @@ npm start
 
 ```markdown
 Titel des Songs
+Vers 1
+Vers 2
+
+---
+
+Vers 1
 Erste Zeile des ersten Verses
 Zweite Zeile des ersten Verses
 
 ---
 
+Vers 2
 Erste Zeile des zweiten Verses
 Zweite Zeile des zweiten Verses
 
