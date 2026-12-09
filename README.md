@@ -1,5 +1,8 @@
 # Live Lyrics
 
+Wichtig!!!
+Das ist die alte (Electron-Basierte) Version. Die neue Version von Live Lyrics ist hier. https://github.com/notWetro/live-lyrics
+
 Eine Electron-App zur Anzeige von Songtexten auf einem zweiten Bildschirm, ähnlich wie SongBeamer oder ProPresenter.
 
 ## Features
